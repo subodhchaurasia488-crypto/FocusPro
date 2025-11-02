@@ -1,0 +1,182 @@
+.app {
+  text-align: center;
+  font-family: sans-serif;
+  padding: 20px;
+}
+.goal-form input {
+  margin: 5px;
+  padding: 8px;
+}
+.goal-form button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.goal-item {
+  background: #f4f4f4;
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.goal-item {
+  background: #fff;
+  padding: 15px;
+  margin: 10px auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  text-align: left;
+}
+
+.goal-item h3 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.progress-bar {
+  background: #eee;
+  border-radius: 10px;
+  height: 10px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.goal-item button {
+  background: #ff5555;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.goal-item button:hover {
+  background: #ff0000;
+}
+
+.goal-buttons button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.goal-buttons button:first-child {
+  background: #4caf50;
+  color: white;
+}
+
+.goal-buttons button:last-child {
+  background: #f44336;
+  color: white;
+}
+
+.goal-item input[type="text"],
+.goal-item input[type="date"] {
+  display: block;
+  margin: 6px 0;
+  padding: 6px;
+  width: 95%;
+}
+
+.goal-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px 18px;
+  margin: 10px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 330px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.goal-card:hover {
+  transform: translateY(-3px);
+}
+
+.goal-card h3 {
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.dates {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.progress-container {
+  margin: 10px 0;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #eee;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  transition: width 0.4s ease;
+}
+
+.goal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.goal-buttons button {
+  flex: 1;
+  margin: 4px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.edit-btn {
+  background: #2196f3;
+  color: white;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: white;
+}
+
+.save-btn {
+  background: #4caf50;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-mode input {
+  display: block;
+  margin: 6px 0;
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
